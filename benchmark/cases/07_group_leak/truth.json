@@ -1,0 +1,22 @@
+{
+  "title": "Same patients in train and test, 8 visits each",
+  "args": [
+    "--train",
+    "train.csv",
+    "--test",
+    "test.csv",
+    "--target",
+    "readmitted",
+    "--group",
+    "patient_id",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "LEAKING",
+  "expected_checks": [
+    "group_leak"
+  ],
+  "metric": "accuracy",
+  "reported": 0.722,
+  "honest": 0.58
+}

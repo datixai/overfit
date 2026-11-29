@@ -1,0 +1,19 @@
+{
+  "title": "City default rate computed from all labels before the split",
+  "args": [
+    "--data",
+    "data.csv",
+    "--target",
+    "defaulted",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "LEAKING",
+  "expected_checks": [
+    "group_target_stats"
+  ],
+  "metric": "accuracy",
+  "reported": 0.794,
+  "honest": 0.757,
+  "note": "Found by a live agent test of the skill; the scanner learned it afterwards."
+}

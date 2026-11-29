@@ -1,0 +1,18 @@
+{
+  "title": "Clean churn model, split done right",
+  "args": [
+    "--train",
+    "train.csv",
+    "--test",
+    "test.csv",
+    "--target",
+    "churned",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "TRUSTWORTHY",
+  "expected_checks": [],
+  "metric": "accuracy",
+  "reported": 0.699,
+  "honest": 0.699
+}

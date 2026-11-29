@@ -1,0 +1,16 @@
+# Overfit
+
+> A skill for AI coding agents that finds out why a machine learning score is too good to be true (data leakage). Gives a verdict TRUSTWORTHY, SUSPECT or LEAKING with the exact column or line, the fix, and the honest score.
+
+## Docs
+- [README](https://github.com/datixai/overfit/blob/main/README.md): what it does, install, use, benchmark
+- [SKILL.md](https://github.com/datixai/overfit/blob/main/skills/overfit/SKILL.md): the full method the agent follows
+- [Leak field guide](https://github.com/datixai/overfit/blob/main/skills/overfit/references/leaks.md): every leak, how to confirm it, the fix
+- [AGENTS.md](https://github.com/datixai/overfit/blob/main/AGENTS.md): compact rules for agents that read a rules file
+
+## Tools
+- [overfit_scan.py](https://github.com/datixai/overfit/blob/main/skills/overfit/scripts/overfit_scan.py): offline scanner, pandas and numpy only. Exit 0 TRUSTWORTHY, 1 SUSPECT, 2 LEAKING.
+- [Benchmark results](https://github.com/datixai/overfit/blob/main/benchmark/RESULTS.md)
+
+## About
+- [Datix AI](https://datixai.com): the AI and data science company that makes Overfit

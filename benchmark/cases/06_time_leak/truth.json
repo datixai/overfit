@@ -1,0 +1,23 @@
+{
+  "title": "Forecast tested on days that sit between training days",
+  "args": [
+    "--train",
+    "train.csv",
+    "--test",
+    "test.csv",
+    "--target",
+    "units_sold",
+    "--time",
+    "date",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "LEAKING",
+  "expected_checks": [
+    "time_leak",
+    "random_time_split"
+  ],
+  "metric": "R squared",
+  "reported": 0.754,
+  "honest": 0.304
+}

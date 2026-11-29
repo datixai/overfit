@@ -1,0 +1,21 @@
+{
+  "title": "300 feature sets tried, the best test score kept",
+  "args": [
+    "--train",
+    "train.csv",
+    "--test",
+    "test.csv",
+    "--target",
+    "label",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "LEAKING",
+  "expected_checks": [
+    "test_selection"
+  ],
+  "metric": "accuracy",
+  "reported": 0.71,
+  "honest": 0.623,
+  "note": "Honest score measured on 4,000 fresh rows from the same generator."
+}

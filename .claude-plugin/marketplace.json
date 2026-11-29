@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "overfit",
+  "description": "Catch data leakage before your model meets production.",
+  "owner": {
+    "name": "Datix AI",
+    "url": "https://datixai.com"
+  },
+  "plugins": [
+    {
+      "name": "overfit",
+      "description": "Finds out why a machine learning score is too good to be true.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

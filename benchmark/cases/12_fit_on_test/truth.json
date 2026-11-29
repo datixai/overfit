@@ -1,0 +1,20 @@
+{
+  "title": "A copy-paste slip: the model is trained on the test set",
+  "args": [
+    "--train",
+    "train.csv",
+    "--test",
+    "test.csv",
+    "--target",
+    "churned",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "LEAKING",
+  "expected_checks": [
+    "fit_on_test"
+  ],
+  "metric": "accuracy",
+  "reported": 1.0,
+  "honest": 0.687
+}

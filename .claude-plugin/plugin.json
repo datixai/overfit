@@ -1,0 +1,20 @@
+{
+  "name": "overfit",
+  "version": "1.0.0",
+  "description": "Finds out why a machine learning score is too good to be true: data leakage checks for data, notebooks and training code, with a verdict, the exact line, the fix and the honest score.",
+  "author": {
+    "name": "Datix AI",
+    "url": "https://datixai.com"
+  },
+  "homepage": "https://github.com/datixai/overfit",
+  "repository": "https://github.com/datixai/overfit",
+  "license": "MIT",
+  "keywords": [
+    "machine-learning",
+    "data-leakage",
+    "data-science",
+    "mlops",
+    "model-evaluation",
+    "skills"
+  ]
+}

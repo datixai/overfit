@@ -1,0 +1,160 @@
+[
+  {
+    "case": "01_clean_churn",
+    "title": "Clean churn model, split done right",
+    "metric": "accuracy",
+    "reported": 0.699,
+    "honest": 0.699,
+    "expected": "TRUSTWORTHY",
+    "verdict": "TRUSTWORTHY",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "02_clean_forecast",
+    "title": "Clean sales forecast, split by date",
+    "metric": "R squared",
+    "reported": 0.572,
+    "honest": 0.572,
+    "expected": "TRUSTWORTHY",
+    "verdict": "TRUSTWORTHY",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "03_duplicate_rows",
+    "title": "An export ran twice: the same rows sit in train and test",
+    "metric": "accuracy",
+    "reported": 0.86,
+    "honest": 0.718,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "04_target_proxy",
+    "title": "A column recorded after the customer already left",
+    "metric": "accuracy",
+    "reported": 0.971,
+    "honest": 0.686,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "05_regression_proxy",
+    "title": "House prices with price_per_sqft as a feature",
+    "metric": "R squared",
+    "reported": 0.997,
+    "honest": 0.932,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [
+      "target_proxy"
+    ],
+    "passed": true
+  },
+  {
+    "case": "06_time_leak",
+    "title": "Forecast tested on days that sit between training days",
+    "metric": "R squared",
+    "reported": 0.754,
+    "honest": 0.304,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "07_group_leak",
+    "title": "Same patients in train and test, 8 visits each",
+    "metric": "accuracy",
+    "reported": 0.722,
+    "honest": 0.58,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "08_select_before_split",
+    "title": "Feature selection on all rows of pure noise",
+    "metric": "accuracy",
+    "reported": 0.76,
+    "honest": 0.58,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "09_oversample_before_split",
+    "title": "Rare churn, oversampled before the split",
+    "metric": "F1 (churners)",
+    "reported": 0.959,
+    "honest": 0.226,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "10_scaler_before_split",
+    "title": "Scaler and mean-imputation fitted on all rows",
+    "metric": "accuracy",
+    "reported": 0.732,
+    "honest": 0.732,
+    "expected": "SUSPECT",
+    "verdict": "SUSPECT",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "11_test_selection",
+    "title": "300 feature sets tried, the best test score kept",
+    "metric": "accuracy",
+    "reported": 0.71,
+    "honest": 0.623,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "12_fit_on_test",
+    "title": "A copy-paste slip: the model is trained on the test set",
+    "metric": "accuracy",
+    "reported": 1.0,
+    "honest": 0.687,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  },
+  {
+    "case": "13_target_encoding",
+    "title": "City default rate computed from all labels before the split",
+    "metric": "accuracy",
+    "reported": 0.794,
+    "honest": 0.757,
+    "expected": "LEAKING",
+    "verdict": "LEAKING",
+    "missed": [],
+    "extra": [],
+    "passed": true
+  }
+]

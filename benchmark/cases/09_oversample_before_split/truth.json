@@ -1,0 +1,18 @@
+{
+  "title": "Rare churn, oversampled before the split",
+  "args": [
+    "--data",
+    "data.csv",
+    "--target",
+    "churned",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "LEAKING",
+  "expected_checks": [
+    "resample_before_split"
+  ],
+  "metric": "F1 (churners)",
+  "reported": 0.959,
+  "honest": 0.226
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Feature selection on all rows of pure noise",
+  "args": [
+    "--data",
+    "data.csv",
+    "--target",
+    "responder",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "LEAKING",
+  "expected_checks": [
+    "fit_before_split"
+  ],
+  "metric": "accuracy",
+  "reported": 0.76,
+  "honest": 0.58
+}

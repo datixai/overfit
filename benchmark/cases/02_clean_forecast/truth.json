@@ -1,0 +1,20 @@
+{
+  "title": "Clean sales forecast, split by date",
+  "args": [
+    "--train",
+    "train.csv",
+    "--test",
+    "test.csv",
+    "--target",
+    "units_sold",
+    "--time",
+    "date",
+    "--code",
+    "train.py"
+  ],
+  "expected_verdict": "TRUSTWORTHY",
+  "expected_checks": [],
+  "metric": "R squared",
+  "reported": 0.572,
+  "honest": 0.572
+}
