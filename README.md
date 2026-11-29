@@ -89,7 +89,7 @@ mkdir -p ~/.agents/skills && cp -r overfit/skills/overfit ~/.agents/skills/
 
 **Cursor, Windsurf, Cline, GitHub Copilot:** copy the matching rules file into your project: [`.cursor/rules/overfit.mdc`](.cursor/rules/overfit.mdc), [`.windsurf/rules/overfit.md`](.windsurf/rules/overfit.md), [`.clinerules/overfit.md`](.clinerules/overfit.md), [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Any other agent: [`AGENTS.md`](AGENTS.md).
 
-The scanner needs Python 3.9+ with pandas and numpy (`pip install -r requirements.txt`). It never trains a model, never changes a file and never uses the network.
+The scanner needs Python 3.10+ with pandas and numpy (`pip install -r requirements.txt`). It never trains a model, never changes a file and never uses the network.
 
 ## Use
 
