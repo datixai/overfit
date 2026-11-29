@@ -7,7 +7,7 @@ An open-source agent skill by Datix AI for Claude Code, Codex, Cursor, Gemini an
 
 ## Status (2026-11-29)
 - Done: skill, scanner (data and code checks), 13-case synthetic benchmark (11/11 leaks caught, 0/2 false alarms), 21 unit tests, README with Datix AI branding, rule files for 6 agents, CI. Live agent test passed after adding the target-encoding check it found. Liftoff score 100/100.
-- In progress: first push to GitHub.
+- In progress: none. Live on GitHub with green CI, topics, description and datixai.com homepage set; Liftoff score 100/100 online.
 - Waiting on: none.
 
 ## Key decisions
@@ -39,8 +39,8 @@ AGENTS.md + .cursor, .windsurf, .clinerules, .github/copilot-instructions.md, ge
 - Claude Code plugin install was not tested with the `claude` CLI on this PC (not installed here).
 
 ## Next steps
-1. Push, then set topics and description (needs approval).
-2. Launch post with the hero image; social preview image in GitHub settings.
+1. Social preview image in GitHub settings (Settings, Social preview; use assets/hero.png).
+2. Launch post with the hero image.
 3. Turn every reported miss into a benchmark case.
 
 ## Rules for this project
@@ -51,3 +51,4 @@ AGENTS.md + .cursor, .windsurf, .clinerules, .github/copilot-instructions.md, ge
 
 ## Progress log
 - 2026-11-29: Built and tested v1.0.0. Benchmark 13/13, tests 21/21. Live agent test found a missed target-encoding leak; added check, benchmark case 13 and SKILL.md guidance. Datix AI logo and datixai.com links added.
+- 2026-11-29: Pushed to GitHub (datixai/overfit). CI fixed for the runner (Python 3.10+). Topics, description and homepage set.
