@@ -157,7 +157,7 @@ Overfit is made by [Datix AI](https://datixai.com), an AI and data science compa
 
 Want a second pair of eyes on a model before it ships, or an AI system built for your business? Visit **[datixai.com](https://datixai.com)**.
 
-More open-source agent skills from us: [github.com/datixai](https://github.com/datixai).
+More open-source agent skills from us: [Liftoff](https://github.com/datixai/liftoff) makes any skill repo launch-ready (this one was launched with it). All of them: [github.com/datixai](https://github.com/datixai).
 
 ## License
 
